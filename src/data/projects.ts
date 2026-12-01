@@ -2,6 +2,24 @@ import type { Project } from "../types";
 
 export const projects: Project[] = [
   {
+    id: "choufmenu",
+    icon: "utensils",
+    name: { fr: "ChoufMenu", en: "ChoufMenu" },
+    categories: ["web"],
+    description: {
+      fr: "Plateforme SaaS de menus digitaux pour restaurants et cafés : les clients scannent un QR code pour découvrir les catégories et les produits, puis commander depuis leur smartphone. Les établissements gèrent leurs menus, commandes et comptes du personnel.",
+      en: "A digital menu SaaS platform for restaurants and cafés. Customers scan a QR code to browse categories and products, then place orders from their smartphones. Businesses can manage menus, orders, and staff accounts.",
+    },
+    features: {
+      fr: ["Menus numériques accessibles par QR code", "Gestion des établissements, catégories et produits", "Prise et suivi des commandes", "Gestion des comptes du personnel"],
+      en: ["Digital menus accessed via QR codes", "Restaurant, category, and product management", "Order placement and tracking", "Staff account management"],
+    },
+    tech: ["React", "Vite", "Tailwind CSS", "Express.js", "MongoDB", "QR Code"],
+    github: "https://github.com/AyaHmida/ChoufMenu",
+    demo: "https://choufmenufrontend.projectscannmenu.workers.dev/",
+    image: "/images/projects/choufmenu.png",
+  },
+  {
     id: "fire",
     icon: "flame",
     name: { fr: "Système anti-incendie", en: "Fire Detection System" },

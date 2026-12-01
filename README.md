@@ -25,7 +25,7 @@ Every bilingual field is `{ fr: "...", en: "..." }`.
 
 ## Replace images and CVs
 - Portrait: replace `public/images/aya.webp` (square, ≥ 720 px, WebP recommended).
-- Project screenshots: put files in `public/images/projects/` (e.g. `smartwash.webp`, 1280×720) and set `image: "/images/projects/smartwash.webp"` on the project. Without `image`, an illustrated cover is shown.
+- Project screenshots: put files in `public/images/projects/` (e.g. `smartwash.webp`, 1280×720) and set `image: "/images/projects/smartwash.webp"` on the project. Replace the ChoufMenu screenshot at `public/images/projects/choufmenu.png`. Without `image`, an illustrated cover is shown.
 - Live demo: add `demo: "https://..."` to a project; the button appears automatically.
 - CVs: replace `public/cv/CV_Aya_Ben_Hmida_FR.pdf` and `public/cv/CV_Aya_Ben_Hmida_EN.pdf` (keep the names).
 - Social preview: in `index.html`, change `og:image` to an absolute URL once deployed (e.g. `https://your-site.app/images/aya.webp`).

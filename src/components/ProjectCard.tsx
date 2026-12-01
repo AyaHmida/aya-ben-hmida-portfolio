@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
-import { Droplets, ExternalLink, Factory, Flame, Github } from "lucide-react";
+import { Droplets, ExternalLink, Factory, Flame, Github, Utensils } from "lucide-react";
 import type { Project } from "../types";
 import { useLang } from "../i18n";
 import Chip from "./Chip";
 
-const icons = { flame: Flame, droplets: Droplets, factory: Factory };
+const icons = { flame: Flame, droplets: Droplets, factory: Factory, utensils: Utensils };
 
 export default function ProjectCard({ project }: { project: Project }) {
   const { t, pick } = useLang();

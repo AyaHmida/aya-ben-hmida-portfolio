@@ -14,7 +14,7 @@ export interface Project {
   demo?: string;
   /** Path under /public, e.g. "/images/projects/smartwash.webp". Falls back to an illustrated cover. */
   image?: string;
-  icon: "flame" | "droplets" | "factory";
+  icon: "flame" | "droplets" | "factory" | "utensils";
 }
 
 export interface Experience {
