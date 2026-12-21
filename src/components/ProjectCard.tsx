@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
-import { Droplets, ExternalLink, Factory, Flame, Github, Utensils } from "lucide-react";
+import { Droplets, ExternalLink, Factory, Flame, Github, Package, Utensils } from "lucide-react";
 import type { Project } from "../types";
 import { useLang } from "../i18n";
 import Chip from "./Chip";
 
-const icons = { flame: Flame, droplets: Droplets, factory: Factory, utensils: Utensils };
+const icons = { flame: Flame, droplets: Droplets, factory: Factory, utensils: Utensils, package: Package };
 
 export default function ProjectCard({ project }: { project: Project }) {
   const { t, pick } = useLang();
@@ -47,9 +47,11 @@ export default function ProjectCard({ project }: { project: Project }) {
         </ul>
         <ul className="mt-5 flex flex-wrap gap-1.5">{project.tech.map((x) => <Chip key={x}>{x}</Chip>)}</ul>
         <div className="mt-6 flex flex-wrap gap-2 pt-1">
-          <a className="btn btn-outline" href={project.github} target="_blank" rel="noopener noreferrer">
-            <Github size={16} aria-hidden />{t.projects.github}<span className="sr-only"> – {name}</span>
-          </a>
+          {project.github && (
+            <a className="btn btn-outline" href={project.github} target="_blank" rel="noopener noreferrer">
+              <Github size={16} aria-hidden />{t.projects.github}<span className="sr-only"> – {name}</span>
+            </a>
+          )}
           {project.demo && (
             <a className="btn btn-primary" href={project.demo} target="_blank" rel="noopener noreferrer">
               <ExternalLink size={16} aria-hidden />{t.projects.demo}<span className="sr-only"> – {name}</span>

@@ -10,11 +10,11 @@ export interface Project {
   description: L10n;
   features: L10n<string[]>;
   tech: string[];
-  github: string;
+  github?: string;
   demo?: string;
   /** Path under /public, e.g. "/images/projects/smartwash.webp". Falls back to an illustrated cover. */
   image?: string;
-  icon: "flame" | "droplets" | "factory" | "utensils";
+  icon: "flame" | "droplets" | "factory" | "utensils" | "package";
 }
 
 export interface Experience {

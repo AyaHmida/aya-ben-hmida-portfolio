@@ -20,6 +20,23 @@ export const projects: Project[] = [
     image: "/images/projects/choufmenu.png",
   },
   {
+    id: "stockerp",
+    icon: "package",
+    name: { fr: "STOCKERP", en: "STOCKERP" },
+    categories: ["web"],
+    description: {
+      fr: "Plateforme ERP web centralisée permettant aux entreprises de gérer leurs opérations quotidiennes : inventaire, achats, ventes, clients, fournisseurs, commandes et facturation.",
+      en: "A web-based ERP management platform that helps businesses manage daily operations, including inventory, purchases, sales, customers, suppliers, orders, and invoicing through a centralized system.",
+    },
+    features: {
+      fr: ["Tableau de bord avec KPI, statistiques de ventes et suivi des stocks", "Gestion des produits, catégories, entrepôts et mouvements de stock", "Gestion des fournisseurs, commandes d’achat et réceptions", "Gestion des clients, devis, commandes de vente et livraisons", "Facturation et gestion des paiements", "Alertes de stock faible et suivi des inventaires", "Gestion des utilisateurs et rôles (Admin et Manager)", "Centralisation des données métier"],
+      en: ["Dashboard with business KPIs, sales statistics, and stock monitoring", "Inventory management: products, categories, warehouses, and stock movements", "Purchase management: suppliers, purchase orders, and goods receipts", "Sales management: customers, quotations, sales orders, and deliveries", "Invoicing and payment management", "Low-stock alerts and inventory tracking", "User and role management (Admin and Manager)", "Centralized business data management"],
+    },
+    tech: ["React", "Vite", "Tailwind CSS", "Node.js", "Express.js", "MongoDB Atlas", "REST API", "JWT Authentication"],
+    demo: "https://stockerp-frontend.netlify.app/",
+    image: "/images/projects/stockerp.png",
+  },
+  {
     id: "fire",
     icon: "flame",
     name: { fr: "Système anti-incendie", en: "Fire Detection System" },
